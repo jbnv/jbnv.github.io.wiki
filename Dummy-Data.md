@@ -8,10 +8,11 @@
 
 # Aurelia: Overview
 
-* [What is Aurelia?](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.1.4/doc/article/what-is-aurelia)
-* Made by the people who made Durandal.
-* [Getting Started](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.1.4/doc/article/getting-started)
-* [Cheat Sheet](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.1.4/doc/article/cheat-sheet)
+**[What is Aurelia?](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.1.4/doc/article/what-is-aurelia)** (In their own words.)
+
+**[Getting Started](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.1.4/doc/article/getting-started)**
+
+**[Cheat Sheet](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.1.4/doc/article/cheat-sheet)**
 
 # The Demo Project: [Dummy Data](http://jbnv.github.io/dummydata/)
 
@@ -25,6 +26,8 @@ Aurelia features demonstrated:
 * Function binding with `click.trigger`.
 * Conditional display with `if.bind`. 
 
+Architecture: An `app` component that calls two other components, `menu` and `demo`. Aurelia components have an HTML file and a JavaScript file. [app.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/app.html) | [app.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/app.js) | [menu.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/menu.html) | [menu.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/menu.js) | [demo.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/demo.html) | [demo.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/demo.js)
+
 # Other Takeaways
 
 Learn a new technology by taking one of your existing works and applying the new technology to it.
@@ -32,7 +35,3 @@ Learn a new technology by taking one of your existing works and applying the new
 Develop in increments. Do one thing at a time.
 
 Commit each incremental change. The commit history you develop in the process is part of your documentation.
-
-# Resources
-
-* [Aurelia](http://aurelia.io)
