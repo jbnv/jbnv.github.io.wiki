@@ -3,8 +3,8 @@
 # What I Did
 
 * Developed a demonstration application with Aurelia.
+* Converted another personal application into Aurelia.
 * Received a crash course in ES6.
-* Dealt with a major issues with a concurrency.
 
 # Aurelia: Overview
 
@@ -13,6 +13,8 @@
 **[Getting Started](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.1.4/doc/article/getting-started)**
 
 **[Cheat Sheet](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.1.4/doc/article/cheat-sheet)**
+
+Other resources: [Chatroom on Gitter](https://gitter.im/Aurelia/Discuss#) | [Stack Overflow](http://stackoverflow.com/questions/tagged/aurelia) | [Documents (Articles, API)](http://aurelia.io/docs.html#/api/home)
 
 # The Demo Project: [Dummy Data](http://jbnv.github.io/dummydata/)
 
@@ -26,7 +28,11 @@ Aurelia features demonstrated:
 * Function binding with `click.trigger`.
 * Conditional display with `if.bind`. 
 
-Architecture: An `app` component that calls two other components, `menu` and `demo`. Aurelia components have an HTML file and a JavaScript file. [app.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/app.html) | [app.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/app.js) | [menu.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/menu.html) | [menu.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/menu.js) | [demo.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/demo.html) | [demo.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/demo.js)
+Architecture: An `app` component that calls two other components, `menu` and `demo`. Aurelia components have an HTML file and a JavaScript file. [app.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/app.html) | [app.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/app.js) | [menu.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/menu.html) | [menu.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/menu.js) | [demo.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/demo.html) | [demo.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/demo.js) The menu and demo components share a [context](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/core/context.js).
+
+# Song Charts
+
+A personal project to record data about popular music, assign scores and create playlists. [Aurelia version](https://github.com/jbnv/SongChartAurelia)
 
 # Other Takeaways
 
