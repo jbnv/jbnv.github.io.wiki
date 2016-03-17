@@ -1,4 +1,4 @@
-*Notes for the presentation to the Mandeville Web Developer Meetup on March 17, 2016.*
+*Notes for discussion with the Mandeville Web Developer Meetup on March 17, 2016.*
 
 # What I Did
 
@@ -41,7 +41,7 @@ Nothing groundbreaking; can do everything with Angular, Knockout and other frame
 
 Code is much cleaner than Angular or Knockout.
 
-If you liked Durandal, you'll love Aurelia.
+If you like Durandal, you'll love Aurelia.
 
 If you are already using Angular etc. in a project, keep using it. But if you are starting a new project and your expertise is JavaScript, consider Aurelia.
 
