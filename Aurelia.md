@@ -26,6 +26,7 @@ Aurelia features demonstrated:
 * Separation of concerns into components (navigation menu and content pane).
 * Content binding with `${}` tags.
 * Function binding with `click.trigger`.
+* Iteration over collections with `repeat.for`.
 * Conditional display with `if.bind`. 
 
 Architecture: An `app` component that calls two other components, `menu` and `demo`. Aurelia components have an HTML file and a JavaScript file. [app.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/app.html) | [app.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/app.js) | [menu.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/menu.html) | [menu.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/menu.js) | [demo.html](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/demo.html) | [demo.js](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/demo.js) The menu and demo components share a [context](https://github.com/jbnv/jbnv.github.io/blob/master/dummydata/src/core/context.js).
@@ -33,6 +34,18 @@ Architecture: An `app` component that calls two other components, `menu` and `de
 # Song Charts
 
 A personal project to record data about popular music, assign scores and create playlists. [Aurelia version](https://github.com/jbnv/SongChartAurelia)
+
+# My Impressions on Aurelia
+
+Nothing groundbreaking; can do everything with Angular, Knockout and other frameworks.
+
+Code is much cleaner than Angular or Knockout.
+
+If you liked Durandal, you'll love Aurelia.
+
+If you are already using Angular etc. in a project, keep using it. But if you are starting a new project and your expertise is JavaScript, consider Aurelia.
+
+Very good for prototyping and rapid development. 
 
 # Other Takeaways
 
