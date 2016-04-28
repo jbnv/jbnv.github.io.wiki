@@ -47,12 +47,7 @@ If you like Durandal, you'll love Aurelia.
 
 If you are already using Angular etc. in a project, keep using it. But if you are starting a new project and your expertise is JavaScript, consider Aurelia.
 
-Very good for prototyping and rapid development. 
-
-# Other Takeaways
-
-Learn a new technology by taking one of your existing works and applying the new technology to it.
-
-Develop in increments. Do one thing at a time.
-
-Commit each incremental change. The commit history you develop in the process is part of your documentation.
+Good applications for Aurelia (and SPAs in general):
+- Data-management applications that provide a UI to an API. 
+- Applications where the user will tolerate upfront loading for improved performance while running. 
+- Prototyping and rapid development. 
