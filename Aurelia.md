@@ -1,12 +1,6 @@
 *Notes for discussion with the Mandeville Web Developer Meetup on March 17, 2016 and #FrontEndParty on April 28, 2016.*
 
-Aurelia is a next-generation framework for single-page Web applications. 
-
-# What I Did
-
-* Developed a demonstration application with Aurelia.
-* Converted another personal application into Aurelia.
-* Received a crash course in ES6.
+Aurelia is a next-generation framework for single-page Web applications in JavaScript. 
 
 # Aurelia: Overview
 
